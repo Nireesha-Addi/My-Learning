@@ -11,3 +11,9 @@ This repository tracks my daily learning journey.
 - Created GitHub account
 - Created my first repository
 - Learned what README is
+
+## Day 2
+- Installed Git
+- Learned git clone
+- Edited file locally
+- Pushed changes from laptop
